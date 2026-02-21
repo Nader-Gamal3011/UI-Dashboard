@@ -7,7 +7,7 @@ Responsive Dashboard & Multi‑Page UI Template
 ## 📄 Overview
 
 **HTML & CSS Template** is a modern, responsive UI template built purely with **HTML5 and CSS3** (no frameworks).  
-It was created as part of the **HTML & CSS practice series** and features a **dashboard layout** with multiple core UI pages.
+It was created as part of the  **HTML & CSS practice series** and features a **dashboard layout** with multiple core UI pages.
 
 This template includes a professional admin‑style dashboard layout with navigation and content panels designed for real‑world web app interfaces.
 
